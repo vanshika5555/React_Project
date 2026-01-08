@@ -1,0 +1,82 @@
+what is react?
+
+1. js library to build dynamic and interactive user interfaces
+2. developed at facebook in 2011
+3. currently most widely used js library for front-end developement
+4. used to create single page application (SPA) 
+                    (not whole page reload)
+
+
+Working of DOM (Document Object Model)
+
+1. Browser takes HTML and create DOM
+2. JS helps us modify DOM based on user actions or events
+3. in big applications, working with DOM becomes complicated
+
+
+Problems with JS
+
+1. React has a simpler mental model
+2. JS is cumbersome 
+3. JS is Error-prone
+4. JS is Hard to maintain
+
+
+Working of React
+
+1. No need to worry about querying and updating DOM
+2. React craetes a web page with small and reusable components
+3. React will take care of creating and updating DOM element 
+4. IT saves a lot of time, cheezein aasan hai, pahele se likhi hai
+
+
+JS Vs React
+
+1. JS is imperative: you define steps to reach you desire state
+2. React is Declarative: You define the target UI state and then react figures out to reach that state
+
+
+Introduction to components
+
+components help us write reusable, modular and better organized
+React application is a tree of components with app 
+component as the root bringing everything together 
+
+
+what is IDE 
+
+1. IDE stands for integrated developement environment 
+2. software suite that consolidates basic tools required for software developement
+3. central hub for coding, finding problems, and testing.
+4. designed to improve developer efficiency
+
+
+what is IDE
+
+1. IDE stands for integrated development environment
+2. software suite that consolidates basic tools required for software development 
+3. central hub for coding, finding problems, and testing
+4. designed to improve developer efficiency
+
+
+Need of IDE
+1. Streamlines development.
+2. Increases productivity.
+3. simplifies complex tasks
+4. offers a unified workplace
+5. IDE features
+   1. code autocomplete
+   2. syntax highlighting
+   3. version control
+   4. error checking
+
+
+create a react app
+
+1. official tool is CRA(create react APP)
+2. Vite is a modern tool to create react project 
+3. vite produces quick and small bundle size 
+4. vite: use npm run dev to launch dev server
+5. use npm start for CRA
+
+Around 1
