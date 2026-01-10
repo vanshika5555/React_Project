@@ -79,4 +79,57 @@ create a react app
 4. vite: use npm run dev to launch dev server
 5. use npm start for CRA
 
-Around 1
+
+File Extensions
+
+.JS
+1. stands for javascript
+2. contains regular js code
+3. used for general logic and components
+
+.JSX
+1. stands for javascript XML
+2. combines javascript with HTML-like tags
+3. makes it easier to design UI components
+
+
+Class Vs Function components
+
+class components
+1. stateful: can manage state
+2. lifecycle: access to lifecycle methods
+3. verbose: more boilerplate code
+4. not preferred anymore
+
+functional components
+1. initially stateless
+2. can use hooks for state and effects 
+3. simpler and more concise
+4. more popular 
+
+ 
+ What is JSX
+
+ 1. definition: JSX determines how the UI will look whenever the component is used
+ 2. Not HTML: through it resembles HTML youre actually writing jsx which stands for javascript XML
+ 3. conversion: JSX gets coverted to regular javascript
+ 4. Babeljs.io/repl is a tool that allows you to see how JSX is transformed into javascript 
+
+
+ 3 ways to define component
+
+
+Other important points
+
+1. Naming: Must be capitalized; lowercase for default HTML
+2. HTML: unlike vanilla JS where you cant directly write HTML-like sysntax using JSX 
+3. CSS: in React, CSS can be directly imported into compenent files, allowing for modular and component-specific styling
+
+
+Dynamic Components 
+
+1. Dynamic content: JSX allows the creation of dynamic and interactive UI Components
+2. javascript expressions: uisng {} we are embed any JSX. this includes variables, function calls, and more.
+
+
+around 1.40
